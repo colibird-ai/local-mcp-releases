@@ -1,3 +1,7 @@
+## v3.0.454 — 2026-11-29
+
+Mail: a send that times out no longer says it was not sent before checking the Outbox, moving and reading mail in slow accounts no longer stops early, and a killed Mail step names where it stopped. Teams messages keep their line breaks, and retrying one is never posted twice. A Mac without MDM no longer says its organization blocked a tool. A key that cannot sign offers Start over.
+
 ## v3.0.452 — 2026-11-24
 
 LM Studio Bionic gets LMCP configured. A computer that cannot be linked offers Start over, and a key the keychain did not sign offers Recover key. Clearer Microsoft 365 sign-in, calendar and Google Drive errors.
