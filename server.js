@@ -7,7 +7,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 
-const server = new McpServer({ name: "local-mcp", version: "3.0.454" });
+const server = new McpServer({ name: "local-mcp", version: "3.0.455" });
 
 const TOOLS = [
   ["add_contact_to_group", "Adds a contact of the Mac's Contacts app (Contacts.app), found by contact_id or by name, to an existing gro..."],
@@ -355,6 +355,7 @@ const TOOLS = [
   ["web_wait_for", "Waits (polls, not a fixed sleep) until an element appears on the page, or times out."],
   ["whatsapp_connect", "Link WhatsApp to Local MCP by showing a QR code right here in the chat — no Terminal needed."],
   ["whatsapp_create_group", "Creates a WhatsApp group and adds the given participants."],
+  ["whatsapp_delete_message", "(Beta) Deletes one of your own WhatsApp messages for everyone in the chat (WhatsApp shows \"This message was..."],
   ["whatsapp_diagnose", "WhatsApp health check (wacli doctor): which account is linked (number), last sync time, store lock, message..."],
   ["whatsapp_disconnect", "Unlink WhatsApp from Local MCP — logs out the linked device on this Mac (via wacli)."],
   ["whatsapp_forward_message", "Forwards one WhatsApp message (text, document, image, video or voice note/audio) to another chat, marked as..."],
