@@ -424,6 +424,7 @@
     "web_wait_for",
     "whatsapp_connect",
     "whatsapp_create_group",
+    "whatsapp_delete_message",
     "whatsapp_diagnose",
     "whatsapp_disconnect",
     "whatsapp_forward_message",
