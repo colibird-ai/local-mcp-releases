@@ -1,3 +1,7 @@
+## v3.0.455 — 2026-12-09
+
+Fixes WhatsApp linking and sending after WhatsApp rejected older clients (error 405). Better diagnostics when typing into apps or launching the menu bar app fails.
+
 ## v3.0.454 — 2026-11-29
 
 Mail: a send that times out no longer says it was not sent before checking the Outbox, moving and reading mail in slow accounts no longer stops early, and a killed Mail step names where it stopped. Teams messages keep their line breaks, and retrying one is never posted twice. A Mac without MDM no longer says its organization blocked a tool. A key that cannot sign offers Start over.
