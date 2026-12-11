@@ -1,3 +1,7 @@
+## v3.0.456 — 2026-12-11
+
+Apple Mail stays usable when it is busy: after a stuck request, Local MCP waits for Mail to answer before asking again, instead of piling up timeouts. Clearer messages, with a direct link, when this Mac still needs to be linked to an account.
+
 ## v3.0.455 — 2026-12-09
 
 Fixes WhatsApp linking and sending after WhatsApp rejected older clients (error 405). Better diagnostics when typing into apps or launching the menu bar app fails.
