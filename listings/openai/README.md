@@ -22,9 +22,9 @@ d=$(mktemp -d) && cp -R listings/openai/.codex-plugin listings/openai/.mcp.json 
 
 ## What the portal checks on upload (learned on 2026-10-09)
 
-- Bump `version` in `plugin.json` on every upload; `name` is `lmcp-app`, the package name of the plugin plugin_asdk_app_6ae082d1… (the old app-6a2f301f… is a different plugin, still published: do not touch it).
+- Bump `version` in `plugin.json` on every upload; `name` is `lmcp-app`, the package name of the published Colibird plugin (the old "LMCP" plugin is a different one, still published: do not touch it).
 - The package must declare the plugin's existing MCP (`mcpServers` → `.mcp.json`, same URL). Without it: "This package omits the plugin's existing MCP". The ZIP that "Download release ZIP" returns does not include that declaration, nor the icon or skills.
 - An icon is required (`interface.logo` / `interface.composerIcon`).
 - Only one review can be active: "Cancel review" before uploading a new version.
-- Test cases, reviewer credentials and the demo video are kept in the dashboard for this plugin, not in the ZIP.
+- Since 1.2.5 the review test cases and the demo video URL go in the ZIP (`extensions.com.openai.review` in `plugin.json`); reviewer credentials stay in the dashboard.
 - "Submit for review" asks the developer to tick six legal attestations; the account owner does that.
