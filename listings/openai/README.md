@@ -6,7 +6,7 @@ Source of the ZIP uploaded to https://platform.openai.com/plugins for the plugin
 .codex-plugin/plugin.json   # this folder
 .mcp.json                   # this folder: the hosted MCP server
 assets/logo.png             # repository root: assets/logo.png (512x512)
-skills/<six skills>/        # repository root: skills/
+skills/<six skills>/        # this folder: skills/ (copies of the root skills/ that say "Colibird"; uploaded 1.2.5)
 ```
 
 Skills in the package: `local-mcp-daily-brief`, `local-mcp-email-to-action`, `local-mcp-pdf-to-sheet`, `local-mcp-calendar`, `local-mcp-email`, `local-mcp-files`. `local-mcp-messages` and `local-mcp-teamchat` are left out on purpose: version 1.0.0 was rejected for relaying third-party integrations.
@@ -16,7 +16,7 @@ Skills in the package: `local-mcp-daily-brief`, `local-mcp-email-to-action`, `lo
 ```bash
 d=$(mktemp -d) && cp -R listings/openai/.codex-plugin listings/openai/.mcp.json "$d"/ \
   && mkdir -p "$d/assets" "$d/skills" && cp assets/logo.png "$d/assets/" \
-  && for s in daily-brief email-to-action pdf-to-sheet calendar email files; do cp -R "skills/local-mcp-$s" "$d/skills/"; done \
+  && cp -R listings/openai/skills/. "$d/skills/" \
   && (cd "$d" && zip -q -r -X lmcp-openai.zip .codex-plugin .mcp.json assets skills) && echo "$d/lmcp-openai.zip"
 ```
 
