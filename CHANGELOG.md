@@ -1,3 +1,31 @@
+## v3.0.456 — 2026-12-11
+
+Apple Mail stays usable when it is busy: after a stuck request, Local MCP waits for Mail to answer before asking again, instead of piling up timeouts. Clearer messages, with a direct link, when this Mac still needs to be linked to an account.
+
+## v3.0.455 — 2026-12-09
+
+Fixes WhatsApp linking and sending after WhatsApp rejected older clients (error 405). Better diagnostics when typing into apps or launching the menu bar app fails.
+
+## v3.0.454 — 2026-11-29
+
+Mail: a send that times out no longer says it was not sent before checking the Outbox, moving and reading mail in slow accounts no longer stops early, and a killed Mail step names where it stopped. Teams messages keep their line breaks, and retrying one is never posted twice. A Mac without MDM no longer says its organization blocked a tool. A key that cannot sign offers Start over.
+
+## v3.0.452 — 2026-11-24
+
+LM Studio Bionic gets LMCP configured. A computer that cannot be linked offers Start over, and a key the keychain did not sign offers Recover key. Clearer Microsoft 365 sign-in, calendar and Google Drive errors.
+
+## v3.0.451 — 2026-11-22
+
+El índice de búsqueda en el cuerpo de los correos ya no frena el disco: trabaja con prioridad baja, queda fuera de Time Machine y, con el índice completo, sólo revisa las carpetas que cambiaron.
+
+## v3.0.450 — 2026-11-19
+
+Tells the person when the Mac is cut for lack of an account or at the Free limit (behind a server switch, off). Microsoft 365 mail sends local files. Cut Macs with a refused key get a way out. LMCP windows are visible to captures and remote desktop. A click on the icon during the link approval says it waits. The account link is offered at most once per opening.
+
+## v3.0.448 — 2026-11-17
+
+Typing into apps now brings the right window to the front first, or stops without typing. Replies with attachments confirm the send, PDF reading no longer mistakes a logo for a missing text layer, OneDrive and closed apps explain what's needed, WhatsApp reads say when a sync is running, Teams transcripts arrive in the beta channel, and many smaller reliability fixes for Mail, Calendar and Reminders.
+
 ## v3.0.446 — 2026-11-12
 
 Bug fixes and reliability improvements: clearer account status for AI assistants, more dependable Mail actions, smoother uninstall and update flows.

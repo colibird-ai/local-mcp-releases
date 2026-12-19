@@ -175,3 +175,20 @@ Still open:
 - **MCP Market** (`https://mcpmarket.com/server/pilot-2`). The edit form at `/manage/tool/pilot-2` does not save until their support reviews the ownership of the repository (it moved from `lanchuske` to `colibird-ai`). Requested by email on 2026-10-09, together with the title «LMCP» and the slug `local-mcp`. When the form saves again, the only stale text is the tool count: remove «191+» from Description, Long description, Feature 1 and FAQ answer 1. Do not press «Sync Now» before the ownership is fixed.
 - **PulseMCP** (`https://www.pulsemcp.com/servers/lanchuske-local-mcp`). No way to correct it today: submissions and edits are paused and the site names no contact. When it reopens, the correction is: name `LMCP`, repository `https://github.com/colibird-ai/local-mcp-releases`, registry name `com.local-mcp/local-mcp`, platforms macOS 13+ and Windows 10+, short description.
 - **TensorBlock profile**. The generated profile `data/profiles/github-lanchuske-local-mcp-releases-bf301799.json` still says «Native macOS MCP server with 105 tools»; the pull request #3411 asks the maintainers how to refresh it.
+
+## O. Grok (xAI) marketplace
+
+- Form: https://grok.com/marketplace/submit-a-plugin. It takes «your plugin or MCP server» for Grok (coming soon), Grok Bot and Cursor, followed by a review. The page shows no fields without a session, so the payload below covers the usual ones. Map each field to the closest value and leave the rest empty.
+- Prepared 2026-12-15. Not submitted: Dario reviews it and sends it.
+- Name: `LMCP`
+- Type: MCP server (and Cursor plugin, if the form asks)
+- Repository: https://github.com/colibird-ai/local-mcp-releases
+- Website: https://www.local-mcp.com
+- Short description: `Local tools that let your AI use Mail, Calendar, Contacts, Teams, Slack, WhatsApp, OneDrive, Google Drive, Notion, Outlook and Office files on Mac and Windows. Runs on your computer.` If the limit is shorter, cut in the order given in `DESCRIPTIONS.md`.
+- Long description: the long description of `DESCRIPTIONS.md`, verbatim.
+- Install / connection: stdio `npx -y local-mcp@latest` (the LMCP app is installed first). For web assistants, remote Streamable HTTP with OAuth at `https://www.local-mcp.com/mcp`.
+- Platforms: macOS 13+ and Windows 10+ (64-bit)
+- Category: Productivity
+- Icon: https://www.local-mcp.com/icon-400.png (or `assets/logo.png`, 512 x 512)
+- Contact: ctpo@colibird.co
+- Rules: no tool count, no version, no «100% local», «private», «GDPR» or pricing word, no «(Mac)» or «(Windows)» after app names (see `DESCRIPTIONS.md`).
