@@ -50,6 +50,7 @@
     "native"
   ],
   "tools": [
+    "accept_additional_usage",
     "add_contact_to_group",
     "agent_ack",
     "agent_authorize",
