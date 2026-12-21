@@ -1,3 +1,7 @@
+## v3.0.458 — 2026-12-21
+
+Apple Mail is more dependable: reading a message works even when Mail's index is slow, a Mail folder on another disk is recognized, and drafts that Mail saves as a quote are reported. Updates now reach Macs whose network blocks the main download server. Clearer messages when Local MCP is busy, and a Mac whose security key stopped working can replace it from the menu bar.
+
 ## v3.0.456 — 2026-12-11
 
 Apple Mail stays usable when it is busy: after a stuck request, Local MCP waits for Mail to answer before asking again, instead of piling up timeouts. Clearer messages, with a direct link, when this Mac still needs to be linked to an account.
