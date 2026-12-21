@@ -7,9 +7,10 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 
-const server = new McpServer({ name: "local-mcp", version: "3.0.456" });
+const server = new McpServer({ name: "local-mcp", version: "3.0.458" });
 
 const TOOLS = [
+  ["accept_additional_usage", "(Beta) Ultra accounts: accepts one block of 100,000 additional actions (USD 10 plus tax) when the cycle's a..."],
   ["add_contact_to_group", "Adds a contact of the Mac's Contacts app (Contacts.app), found by contact_id or by name, to an existing gro..."],
   ["agent_ack", "Tells the senders that this session read the messages agent_inbox returned, one message_id each, and takes..."],
   ["agent_authorize", "Decides whether this computer's installed Agent Mesh contract allows acting on one Mesh message, from the m..."],
@@ -290,7 +291,7 @@ const TOOLS = [
   ["things_update_todo", "(Beta) Changes a to-do of Things 3, by its id from things_list_todos: its title, notes, deadline, start dat..."],
   ["thunderbird_accounts_status", "Reports, per mail account of the Thunderbird profile on this computer, whether Local MCP can send from it:..."],
   ["thunderbird_disconnect", "Stops Local MCP from sending from one Thunderbird account: removes the password Local MCP stored for it fro..."],
-  ["thunderbird_list_accounts", "Lists the mail accounts of the Thunderbird profile on this computer: id, name, address, type (imap, pop3 or..."],
+  ["thunderbird_list_accounts", "Lists the mail accounts of the Thunderbird profile on this computer: id, name, address, type (imap, pop3, e..."],
   ["thunderbird_list_emails", "Lists the newest messages of one Thunderbird folder, newest first: id, sender, recipients, subject, date, s..."],
   ["thunderbird_read_email", "Reads one Thunderbird message by the id thunderbird_list_emails or thunderbird_search_emails returned: send..."],
   ["thunderbird_search_contacts", "Searches Thunderbird's address books on this computer (the personal one and the collected addresses) for `q..."],
@@ -375,7 +376,7 @@ const TOOLS = [
   ["window_focus", "Brings a window (by window_id from list_windows) to the front and activates its app."],
   ["window_set_frame", "Pins a window (by window_id) to fixed bounds {x,y,w,h} in global points, so every take is framed identicall..."],
   ["word_append", "Appends text to the end of an existing Word (.docx) document at `path`, preserving the document's existing..."],
-  ["word_create", "Creates a new Word (.docx) document at `path` with the given text content (and an optional title rendered a..."],
+  ["word_create", "Creates a new Word (.docx) document at `path` from plain text: each line of `content` becomes a paragraph,..."],
   ["word_read", "Reads text content from a Word document (.docx file)."],
   ["zalo_connect", "Link Zalo to Local MCP by showing a QR code right here in the chat."],
   ["zalo_diagnose", "Reports Zalo's link state and what to do next if Zalo tools aren't working."],
