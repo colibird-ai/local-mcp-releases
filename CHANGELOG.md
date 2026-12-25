@@ -1,3 +1,7 @@
+## v3.0.459 — 2026-12-25
+
+Office files are more reliable: Excel sheets show their real text, writing a cell is checked before your workbook is replaced, and when a workbook has a password or a PDF is damaged, LMCP says so and what to do. A password-protected Word document now says so. In Calendar, you can delete or change one date of a repeating event even when it is years away. Sending the same delete twice no longer removes a second date. An Obsidian note that is only in the cloud no longer makes LMCP close. Replies in Apple Mail find the original message when two accounts share a name. After a week without use, WhatsApp gets time to sync before it answers. When this Mac is offline, Retry now reconnects.
+
 ## v3.0.458 — 2026-12-21
 
 Apple Mail is more dependable: reading a message works even when Mail's index is slow, a Mail folder on another disk is recognized, and drafts that Mail saves as a quote are reported. Updates now reach Macs whose network blocks the main download server. Clearer messages when Local MCP is busy, and a Mac whose security key stopped working can replace it from the menu bar.
