@@ -7,7 +7,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 
-const server = new McpServer({ name: "local-mcp", version: "3.0.458" });
+const server = new McpServer({ name: "local-mcp", version: "3.0.459" });
 
 const TOOLS = [
   ["accept_additional_usage", "(Beta) Ultra accounts: accepts one block of 100,000 additional actions (USD 10 plus tax) when the cycle's a..."],
