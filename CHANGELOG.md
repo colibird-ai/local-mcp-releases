@@ -1,3 +1,7 @@
+## v3.0.461 — 2026-12-29
+
+At your Mac, you can now connect Microsoft 365 by signing in in your browser, with no code to type. Searching Messages by date now uses your Mac's time zone, so no hours of the day are left out.
+
 ## v3.0.459 — 2026-12-25
 
 Office files are more reliable: Excel sheets show their real text, writing a cell is checked before your workbook is replaced, and when a workbook has a password or a PDF is damaged, LMCP says so and what to do. A password-protected Word document now says so. In Calendar, you can delete or change one date of a repeating event even when it is years away. Sending the same delete twice no longer removes a second date. An Obsidian note that is only in the cloud no longer makes LMCP close. Replies in Apple Mail find the original message when two accounts share a name. After a week without use, WhatsApp gets time to sync before it answers. When this Mac is offline, Retry now reconnects.
